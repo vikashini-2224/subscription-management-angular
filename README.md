@@ -1,3 +1,5 @@
+> **Repository status: documentation only.** This repository outlines an Angular subscription management application. The features and setup instructions below describe the intended project; no application source code is currently present here.
+
 # Subscription Management System
 
 A fully responsive Angular application for managing user subscriptions with dynamic plan upgrades, JWT-secured access, and NgRx state management.
